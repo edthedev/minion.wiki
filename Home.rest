@@ -1,7 +1,7 @@
 Commands
 --------------
 
-Command descriptions:
+Command descriptions::
     count - display a count of the results
     dates - display matching files with dates, in date order
     find - synonym for list 
@@ -22,7 +22,7 @@ Options
 ----------------
 Not all options are available with all commands. If a useful option is missing for a command, please feel file to open an issue, and it can be added.
 
-Options:
+Options::
     -a --archives           Search archive folders for matches. 
     -e --editor=<editor>    Open files with the specified editor.       [default: vim]
     -f --files              Display raw file names when listing files.
@@ -30,3 +30,96 @@ Options:
     -h --help               Show this help.
     --max=<max>             Maximum results to display. [default: 10]
     --version               Show version.
+== Using Minion ==
+
+Minion is designed primarily as a quick and dirty way to take notes. 
+Minion makes sure that all of your notes are stored in a consistent
+location, and include the date that they were created as the second line of the file. 
+
+{{{
+    minion --remind take out the trash
+}}}
+Will create a file called take-out-the-trash.txt in $HOME/Dropbox/notes/inbox
+
+Minion's secondary purpose is to help you find and organize those same notes.
+To find your take out the trash reminder, run:
+{{{
+    minion take out
+}}}
+or:
+{{{
+    minion trash
+}}}
+
+By default, Minion assumes you want to 'review' the results of your search
+one file at a time.
+
+When reviewing, you can enter commands to organize your notes.
+
+To move your note into a folder called 'tomorrow':
+{{{
+minion trash
+1 of 1681 files match search trash in directory /home/delaport/Dropbox/notes
+-- 1/1
+
+---- Selected: 
+-------------------------
+inbox/take out the trash
+Action? >tomorrow 
+Moved to /home/delaport/Dropbox/notes/tomorrow/take-out-the-trash.txt.txt
+}}}
+
+To review the contents of your note:
+{{{
+minion trash
+1 of 1681 files match search trash in directory /home/delaport/Dropbox/notes
+-- 1/1
+
+---- Selected: 
+-------------------------
+tomorrow/take out the trash
+Action? view 
+
+take out the trash
+Created 2012-04-11
+(END) 
+}}}
+
+To archive your reminder (since you completed it):
+{{{
+minion trash
+1 of 1681 files match search trash in directory /home/delaport/Dropbox/notes
+-- 1/1
+
+---- Selected: 
+-------------------------
+tomorrow/take out the trash
+Action? done 
+Moved to /home/delaport/Dropbox/notes/archive.12.04/take-out-the-trash.txt.txt
+}}}
+
+Notice that Minion never throws anything away, it just archives them.
+By default, Minion ignores files that have been archived. You can override
+this behavior with the --archives command line flag.
+
+You can get information about it's additional uses with 
+{{{
+   minion --help
+}}}
+
+
+== Installing ==
+
+1. Download the source code.
+
+2. Modify add_to_your_profile as needed.
+Minion assumes that all of your notes are stored in $HOME/Dropbox/notes unless you modify this file.
+
+3. Make sure Python 2.6 or later is installed.
+
+4. Make sure the file 'minion' has permissions to run.
+{{{
+chmod +x minion
+}}}
+
+5. Give Minion a try. See above for examples.

@@ -1,0 +1,10 @@
+Examples for using Minion within a .conkyrc:
+
+${execi 10 /home/delaport/Minion/minion list today }
+${execi 60 /home/delaport/Minion/minion count today }
+${execi 60 /home/delaport/Minion/minion count inbox }
+${execi 60 /home/delaport/Minion/minion count urgent }
+${execi 60 /home/delaport/Minion/minion count next}
+${execi 60 /home/delaport/Minion/minion count soon }
+${execi 60 /home/delaport/Minion/minion count important}
+${execi 60 /home/delaport/Minion/minion count waiting }
