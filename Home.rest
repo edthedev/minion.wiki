@@ -1,5 +1,6 @@
 Commands
 --------------
+TODO: Update this with all the new commands.
 
 Command descriptions::
     count - display a count of the results
