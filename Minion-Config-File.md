@@ -33,4 +33,13 @@ I personally use home=~/Box Sync at work, and home=~/Dropbox at home, and have .
     templates=~/.vim/bundle/minion/templates 
     filename_sep=-
 
-Editor simply controls which program on your computer is invoked when a Minion command results in opening a text file on the command line. Minion will instead use sensible defaults for non-text files such as PDF and HTML files.
+*Editor* controls which program on your computer is invoked when a Minion command results in opening a text file on the command line. Minion will instead use sensible defaults for non-text files such as PDF and HTML files.
+
+*Extension* controls the file extension added to newly created notes. Common preferences are *.txt* and *.md*.
+
+*Templates* controls the location of the Minion template files used for the 'minion template' command. To add a new template called foo, add a file to this folder called foo_template.txt. If it's awesome, please send it to me to share with other Minion users. :)
+
+Minion avoids using spaces in new file names as spaces in filenames introduce unnecessary ambiguity, both technical and logistical. The *filename_sep* settings controls what character will be used to replace spaces when note titles are converted into filenames.
+
+
+
