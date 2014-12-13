@@ -10,7 +10,7 @@ Type a name for the new note and hit enter.
 
     :MinionNote TPS Reports Memo
 
-A new file will be created.
+A new file will be created and opened.
 
 >~/inbox/TPS-Reports-Memo.txt
 
