@@ -17,3 +17,6 @@ A new file will be created.
     TPS Reports Memo
     ================
     :date: 2014-12-12
+
+You can modify the default content in 'notes_template.txt', in the templates directory. The templates directory is specified in the .minion config file.
+
