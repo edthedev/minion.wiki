@@ -1,4 +1,5 @@
 # Installation
-1 [Command Line Install](Install)
-1 [Installation as Vim plugin](Vim_Plugin_Install)
-# Etc
+[Command Line Install](Install)
+[Installation as Vim plugin](Vim_Plugin_Install)
+# Use
+[[Week_Plan]]
