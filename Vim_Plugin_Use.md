@@ -18,5 +18,5 @@ A new file will be created and opened.
     ================
     :date: 2014-12-12
 
-You can modify the default content in 'notes_template.txt', in the templates directory. The templates directory is specified in the .minion config file.
+You can modify the default content in 'notes_template.txt', in the templates directory. The templates directory is specified in the [Minion Config File].
 
