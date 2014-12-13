@@ -1,6 +1,6 @@
 # Installation
 1. [Command Line Install](Install)
-1. [Installation as Vim plugin](Install_Vim_Plugin)
+1. [Or Install as Vim plugin](Install_Vim_Plugin)
 
 # Use
 1. [Command Line Use](Command_Line_Use)
