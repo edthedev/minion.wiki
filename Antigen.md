@@ -1,7 +1,7 @@
 # Installation as an Antigen Plugin
 Minion can be installed as an [Antigen](https://github.com/zsh-users/antigen) plugin.
 
-*You can safely run Minion as both an Antigen plugin and a Vim plugin at the same time. Both installations will simply use the ~/.minion file for configuration.*
+*You can safely run Minion as both an Antigen plugin and a [Vim plugin](Install_Vim_Plugin) at the same time. Both installations will simply use the ~/.minion file for configuration.*
 
 Requirements:
  - [Python 2.6 or 2.7](https://www.python.org/downloads/)
