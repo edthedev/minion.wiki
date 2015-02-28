@@ -1,0 +1,33 @@
+# Installation as an Antigen Plugin
+Minion can be installed as an [Antigen]() plugin.
+Minion requires Python 2.6 or 2.7.
+*You can safely run Minion as both an Antigen plugin and a Vim plugin at the same time. Both installations will simply use the ~/.minion file for configuration.*
+
+1. Install Antigen as normal.
+
+2.  Add the following line to your .zshrc:
+
+	antigen bundle edthedev/minion
+
+3. Start a new instance of Zshell.
+Minion will be cloned into ~/.antigen/repos, and the default ~/.minion will be created if it did not already exist. All minion commands should now appear on your Zshell path.
+
+4. (Optional) Edit the alias file to enable or disable your preferred minion aliases. Restart Zshell when finished.
+
+	~/.antigen/repos/https-COLON--SLASH--SLASH-github.com-SLASH-edthedev-SLASH-minion.git/aliases_for_minion.zsh
+
+5. (Optional) Edit `~/.minion` to set your notes directory.
+
+	```
+	[notes]
+	home = ~/Documents
+	```
+
+6. (Optional) Edit `~/.minion` to modify the default editor, templates, and text file extension.
+
+	```
+	[compose]
+	templates = /Users/edward/.vim/bundle/minion/plugin/../templates
+	extension = .md
+	editor = vim
+	```
