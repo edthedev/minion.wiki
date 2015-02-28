@@ -3,11 +3,22 @@ Minion can be installed as an [Antigen](https://github.com/zsh-users/antigen) pl
 Minion requires Python 2.6 or 2.7.
 *You can safely run Minion as both an Antigen plugin and a Vim plugin at the same time. Both installations will simply use the ~/.minion file for configuration.*
 
-1. Install Antigen as normal.
+1. [Install Antigen](https://github.com/zsh-users/antigen#usage)
 
 2.  Add the following line to your .zshrc:
 
 	antigen bundle edthedev/minion
+
+Be sure to add if after the Antigen source command and before the Antigen apply command:
+
+	# Too soon.
+	source /path-to-antigen-clone/antigen.zsh
+	...
+	# Anywhere in here is fine...
+	antigen bundle edthedev/minion
+	...
+	antigen apply
+	# Too late.
 
 3. Start a new instance of Zshell.
 Minion will be cloned into ~/.antigen/repos, and the default ~/.minion will be created if it did not already exist. All minion commands should now appear on your Zshell path.
