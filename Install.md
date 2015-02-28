@@ -14,7 +14,7 @@ Minion requires [Python2](http://python.org).
 		Add the following to your profile (e.g. `~/.bashrc`):
 		
 		```sh
-		source ~/minion/add_to_your_profile
+		source ~/minion/add_to_your_profile.zsh
 		```
 	* `fish`:
 		
