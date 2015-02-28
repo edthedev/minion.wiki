@@ -1,7 +1,10 @@
-# Setup
-1. [Command Line Install](Install)
-1. [Or Install as a Vim plugin](Install_Vim_Plugin)
+# Recommended Setup
+1. [Install as Antigen Plugin](Antigen)
 1. [Configuration](Minion_Config_File)
+
+# Alternative Setups
+1. [Install as a Vim plugin](Install_Vim_Plugin)
+1. [Install Manually](Install)
 
 # Use
 1. [Command Line Use](Command_Line_Use)
